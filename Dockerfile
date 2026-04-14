@@ -1,3 +1,2 @@
-FROM nginx:alpine
-COPY nginx.conf /etc/nginx/nginx.conf
+FROM traefik/whoami
 EXPOSE 80
